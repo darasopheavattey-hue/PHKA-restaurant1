@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PHKA Restaurant Menu - Browse our authentic Cambodian dishes, seafood, and beverages.">
+    <title>Menu - PHKA Restaurant</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/menu.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top" id="main-navbar">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand p-0" href="index.html">
+                <img src="Images/logo.png" class="logo" alt="PHKA Restaurant Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="event.html">Event</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link nav-reservation" href="reservation.html">Reservation</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero py-5">
+        <h1>Our Restaurant Menu</h1>
+        <p>Check out the dishes that you want to order.</p>
+    </section>
+
+    <section class="search-section">
+        <input type="text" id="search" placeholder="Search Menu..." onkeyup="searchMenu()" class="form-control mx-auto" style="max-width:500px; border-radius:25px; padding:12px 20px; font-size:1rem;">
+    </section>
+
+    <section class="menu-container">
+        <div class="card">
+            <img src="Images/crabfriedrice.png" alt="Crab Fried Rice">
+            <div class="card-body">
+                <h2>Crab Fried Rice</h2>
+                <p>$6.50</p>
+            </div>
+        </div>
+        <!-- card 2 -->
+        <div class="card">
+            <img src="Images/fishAmork.png" alt="Fish Amork">
+            <div class="card-body">
+                <h2>Fish Amork</h2>
+                <p>$8.50</p>
+            </div>
+        </div>
+        <!-- card 3 -->
+        <div class="card">
+            <img src="Images/fishang.png" alt="Trey Ros Ampil">
+            <div class="card-body">
+                <h2>Trey Ros Ampil</h2>
+                <p>$6.00</p>
+            </div>
+        </div>
+        <!-- card 4 -->
+        <div class="card">
+            <img src="Images/steak.png" alt="Steak">
+            <div class="card-body">
+                <h2>Steak</h2>
+                <p>$12.50</p>
+            </div>
+        </div>
+        <!-- card 5 -->
+        <div class="card">
+            <img src="Images/Pasta.png" alt="Creamy Garlic Shrimp with Pasta">
+            <div class="card-body">
+                <h2>Creamy Garlic Shrimp with Pasta</h2>
+                <p>$7.50</p>
+            </div>
+        </div>
+        <!-- card 6 -->
+        <div class="card">
+            <img src="Images/mushroomsoup.png" alt="Mushroom Soup">
+            <div class="card-body">
+                <h2>Mushroom Soup</h2>
+                <p>$8.00</p>
+            </div>
+        </div>
+        <!-- card 7 -->
+        <div class="card">
+            <img src="Images/loklak.png" alt="Khmer Beef Loklak">
+            <div class="card-body">
+                <h2>Khmer Beef Loklak</h2>
+                <p>$5.00</p>
+            </div>
+        </div>
+        <!-- card 8 -->
+        <div class="card">
+            <img src="Images/roastmeat.png" alt="Roast Meat">
+            <div class="card-body">
+                <h2>Roast Meat</h2>
+                <p>$10.00</p>
+            </div>
+        </div>
+        <!-- card 9 -->
+        <div class="card">
+            <img src="Images/kako.png" alt="Samlor Kako">
+            <div class="card-body">
+                <h2>Samlor Kako</h2>
+                <p>$11.50</p>
+            </div>
+        </div>
+        <!-- card 10 -->
+        <div class="card">
+            <img src="Images/scallops.png" alt="Stir-fried Sea Scallops">
+            <div class="card-body">
+                <h2>Stir-fried Sea Scallops</h2>
+                <p>$7.50</p>
+            </div>
+        </div>
+        <!-- card 11 -->
+        <div class="card">
+            <img src="Images/prohue.png" alt="Samlar Prohue">
+            <div class="card-body">
+                <h2>Samlar Prohue</h2>
+                <p>$8.50</p>
+            </div>
+        </div>
+        <!-- card 12 -->
+        <div class="card">
+            <img src="Images/prawnpepper.png" alt="Mekong River Prawn with Kampot Pepper">
+            <div class="card-body">
+                <h2>Mekong River Prawn with Kampot Pepper</h2>
+                <p>$6.50</p>
+            </div>
+        </div>
+        <!-- card 13 -->
+        <div class="card">
+            <img src="Images/sachkoAng.png" alt="Sach Ko Ang">
+            <div class="card-body">
+                <h2>Sach Ko Ang</h2>
+                <p>$7.00</p>
+            </div>
+        </div>
+        <!-- card 14 -->
+        <div class="card">
+            <img src="Images/prawnsoup.png" alt="Cambodia Sour Prawn Soup">
+            <div class="card-body">
+                <h2>Cambodia Sour Prawn Soup</h2>
+                <p>$9.00</p>
+            </div>
+        </div>
+        <!-- card 15 -->
+        <div class="card">
+            <img src="Images/roastchicken.png" alt="Roast Chicken">
+            <div class="card-body">
+                <h2>Roast Chicken</h2>
+                <p>$15.00</p>
+            </div>
+        </div>
+        <!-- card 16 -->
+        <div class="card">
+            <img src="Images/terkKrueng.png" alt="Terk Krueng">
+            <div class="card-body">
+                <h2>Terk Krueng</h2>
+                <p>$8.00</p>
+            </div>
+        </div>
+        <!-- card 17 -->
+        <div class="card">
+            <img src="Images/prahokang.png" alt="Prahok Ang">
+            <div class="card-body">
+                <h2>Prahok Ang</h2>
+                <p>$8.50</p>
+            </div>
+        </div>
+        <!-- card 18 -->
+        <div class="card">
+            <img src="Images/prakhoktis.png" alt="Prahok Ktis with Crispy Rice">
+            <div class="card-body">
+                <h2>Prahok Ktis with Crispy Rice</h2>
+                <p>$8.50</p>
+            </div>
+        </div>
+        <!-- card 19 -->
+        <div class="card">
+            <img src="Images/numbanhjok.png" alt="Num Banhjok">
+            <div class="card-body">
+                <h2>Num Banhjok</h2>
+                <p>$6.50</p>
+            </div>
+        </div>
+        <!-- card 20 -->
+        <div class="card">
+            <img src="Images/salmonsteak.png" alt="Salmon Steak">
+            <div class="card-body">
+                <h2>Salmon Steak</h2>
+                <p>$12.50</p>
+            </div>
+        </div>
+        <!-- card 21 -->
+        <div class="card">
+            <img src="Images/dessertset.png" alt="Khmer Dessert Set">
+            <div class="card-body">
+                <h2>Khmer Dessert Set</h2>
+                <p>$8.50</p>
+            </div>
+        </div>
+        <!-- card 22 -->
+        <div class="card">
+            <img src="Images/lotwithcocnut.png" alt="Lort with Coconut">
+            <div class="card-body">
+                <h2>Lort with Coconut</h2>
+                <p>$3.50</p>
+            </div>
+        </div>
+        <!-- card 23 -->
+        <div class="card">
+            <img src="Images/nomai.png" alt="Nomai">
+            <div class="card-body">
+                <h2>Nomai</h2>
+                <p>$3.50</p>
+            </div>
+        </div>
+        <!-- card 24 -->
+        <div class="card">
+            <img src="Images/NomAkaoTnaot .png" alt="Nom Akao Tnaot">
+            <div class="card-body">
+                <h2>Nom Akao Tnaot</h2>
+                <p>$4.50</p>
+            </div>
+        </div>
+        <!-- card 25 -->
+        <div class="card">
+            <img src="Images/mango.png" alt="Mango with Sticky Rice">
+            <div class="card-body">
+                <h2>Mango with Sticky Rice</h2>
+                <p>$4.50</p>
+            </div>
+        </div>
+        <!-- card 26 -->
+        <div class="card">
+            <img src="Images/lemonjuice.png" alt="Lemon Juice">
+            <div class="card-body">
+                <h2>Lemon Juice</h2>
+                <p>$3.50</p>
+            </div>
+        </div>
+        <!-- card 27 -->
+        <div class="card">
+            <img src="Images/strawberrysoda.png" alt="Strawberry Soda">
+            <div class="card-body">
+                <h2>Strawberry Soda</h2>
+                <p>$3.50</p>
+            </div>
+        </div>
+        <!-- card 28 -->
+        <div class="card">
+            <img src="Images/watermelodrinks.png" alt="Watermelon Juice">
+            <div class="card-body">
+                <h2>Watermelon Juice</h2>
+                <p>$3.50</p>
+            </div>
+        </div>
+        <!-- card 29 -->
+        <div class="card">
+            <img src="Images/passionfruit.png" alt="Passionfruit Juice">
+            <div class="card-body">
+                <h2>Passionfruit Juice</h2>
+                <p>$3.50</p>
+            </div>
+        </div>
+        <!-- card 30 -->
+        <div class="card">
+            <img src="Images/wine.png" alt="Wine">
+            <div class="card-body">
+                <h2>Wine</h2>
+                <p>$12.50 / Glass</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer mt-5">
+        <div class="footer-container">
+            <!-- Logo Column -->
+            <div class="footer-col footer-logo-col">
+                <h2 class="footer-logo">PHKA Restaurant</h2>
+            </div>
+            <!-- Navigation Links -->
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><a href="#">Directions</a></li>
+                    <li><a href="#">What's Around Us</a></li>
+                    <li><a href="#">Old Market</a></li>
+                    <li><a href="#">Get In Touch</a></li>
+                </ul>
+            </div>
+            <!-- Address Column -->
+            <div class="footer-col">
+                <h4>Visit Us</h4>
+                <p>N 251, St. 184</p>
+                <p>12206 Phnom Penh</p>
+                <p>+855 23 992 500</p>
+                <p>Cambodia</p>
+            </div>
+            <!-- Payment Methods -->
+            <div class="footer-col">
+                <h4>Accepted Cards</h4>
+                <p>We accept:</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+            <!-- Social Media Links -->
+            <div class="footer-col footer-socials">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <!-- Bottom Copyright Bar -->
+        <div class="footer-bottom">
+            <p>© 2026 PHKA Restaurant. All Rights Reserved.</p>
+            <p><a href="#">Terms &amp; Conditions</a> | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Java/menu.js"></script>
+</body>
+</html>
